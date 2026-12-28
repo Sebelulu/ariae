@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Ariæ",
+    "slug": "ariae",
+    "scheme": "ariae",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "no.zimmerdigital.ariae",
+      "infoPlist": { "CFBundleDevelopmentRegion": "nb", "CFBundleLocalizations": ["nb"] },
+      "entitlements": { "com.apple.developer.usernotifications.time-sensitive": true }
+    },
+    "android": {
+      "package": "no.zimmerdigital.ariae",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": { "favicon": "./assets/favicon.png", "output": "single" },
+    "plugins": [
+      "expo-router",
+      ["expo-sqlite", { "useSQLCipher": true }],
+      ["expo-secure-store", { "faceIDPermission": "Ariæ bruker Face ID for å holde helsedataene dine låst." }],
+      ["expo-local-authentication", { "faceIDPermission": "Ariæ bruker Face ID for å holde helsedataene dine låst." }]
+    ]
+  }
+}
