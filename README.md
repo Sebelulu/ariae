@@ -9,7 +9,8 @@ npm ci
 npm test                 # core logic, database and backup, on Node
 npm run typecheck
 npx expo start --web     # browser preview, in memory only, invented data only
-npx eas-cli@latest build --platform ios --profile preview   # iPhone build in Expo's cloud
+scripts/ios.sh setup        # once: save the Expo and Apple keys on this machine
+scripts/ios.sh release      # build in Expo's cloud and upload to TestFlight
 ```
 
 Expo Go will not work: it has no SQLCipher, and the app refuses to open without encryption.
