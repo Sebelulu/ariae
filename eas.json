@@ -1,9 +1,29 @@
 {
-  "cli": { "appVersionSource": "remote" },
-  "build": {
-    "development": { "developmentClient": true, "distribution": "internal" },
-    "preview": { "distribution": "internal", "autoIncrement": true },
-    "production": { "autoIncrement": true }
+  "cli": {
+    "appVersionSource": "remote"
   },
-  "submit": { "production": {} }
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "autoIncrement": true
+    },
+    "production": {
+      "autoIncrement": true
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "ascAppId": "6853630120",
+        "appleTeamId": "8NSABP2ATY",
+        "ascApiKeyPath": "../.config/ariae/AuthKey.p8",
+        "ascApiKeyId": "FZQSA4VC53",
+        "ascApiKeyIssuerId": "812dd03c-0817-4ade-9d76-8a5688e46959"
+      }
+    }
+  }
 }
